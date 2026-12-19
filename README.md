@@ -6,13 +6,16 @@ A simple web application built using Python and the Flask microframework. The pr
 
 ```text
 .
-└── templates/
-    ├── layout.html
-    └── test.html
+├── static/
+│   └── media/
+│       └── smilingpython.png
+├── templates/
+│   ├── layout.html
+│   └── test.html
 ├── .gitignore
 ├── main.py
-├──readme.md
-└──requirements.txt
+├── README.md
+└── requirements.txt
 ```
 
 ### Install requirements
